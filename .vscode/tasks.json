@@ -1,0 +1,87 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Run Python - Debug Mode",
+            "type": "shell",
+            "command": "python",
+            "args": [
+                "src/firefox_history_cleaner.py",
+                "--dry-run",
+                "--debug"
+            ],
+            "group": {
+                "kind": "test",
+                "isDefault": false
+            },
+            "presentation": {
+                "reveal": "always",
+                "panel": "new"
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "Run Python - Dry Run",
+            "type": "shell",
+            "command": "python",
+            "args": [
+                "src/firefox_history_cleaner.py",
+                "--dry-run"
+            ],
+            "group": {
+                "kind": "test",
+                "isDefault": false
+            },
+            "presentation": {
+                "reveal": "always",
+                "panel": "new"
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "Run Python - Live Mode",
+            "type": "shell",
+            "command": "python",
+            "args": [
+                "src/firefox_history_cleaner.py"
+            ],
+            "group": {
+                "kind": "test",
+                "isDefault": false
+            },
+            "presentation": {
+                "reveal": "always",
+                "panel": "new"
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "Run Batch - Interactive Menu",
+            "type": "shell",
+            "command": "${workspaceFolder}/run_cleaner.bat",
+            "group": {
+                "kind": "test",
+                "isDefault": false
+            },
+            "presentation": {
+                "reveal": "always",
+                "panel": "new"
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "Run Batch - Scheduled (Silent)",
+            "type": "shell",
+            "command": "${workspaceFolder}/run_cleaner_scheduled.bat",
+            "group": {
+                "kind": "test",
+                "isDefault": false
+            },
+            "presentation": {
+                "reveal": "always",
+                "panel": "new"
+            },
+            "problemMatcher": []
+        }
+    ]
+}

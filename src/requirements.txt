@@ -1,0 +1,3 @@
+# Requirements for Firefox History Cleaner
+psutil>=5.8.0
+win11toast>=0.34

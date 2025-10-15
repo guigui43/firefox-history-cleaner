@@ -1,0 +1,17 @@
+# Firefox History Cleaner Configuration
+#
+# This file contains the URL patterns to be removed from Firefox history.
+# Each line represents a pattern that will be used in a SQL LIKE query.
+# Use % as wildcard characters.
+#
+# Examples:
+# %example.com% - matches any URL containing "example.com"
+# %facebook.com% - matches any URL containing "facebook.com"
+
+# Social media
+%facebook.com%
+
+# Google services
+%www.google.com%
+%www.google.fr%
+%photos.google.com%
